@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ciallo～(∠・ω&lt; )⌒★</string>
+    <string name="default_kaomoji">༼\u2060\u0020\u2060つ\u2060\u0020\u2060◕\u2060‿\u2060◕\u2060\u0020\u2060༽\u2060つ</string>
+    <string name="default_ciallo">Ciallo～(∠・ω&lt; )⌒★</string>
+
+    <string name="symbol_undo">↶</string>
+    <string name="symbol_redo">↷</string>
+    <string name="symbol_manage">✎</string>
+    <string name="symbol_done">✓</string>
+    <string name="symbol_panel_size">⤢</string>
+    <string name="symbol_cancel">✕</string>
+    <string name="symbol_save">✓</string>
+    <string name="symbol_width">↔</string>
+    <string name="symbol_height">↕</string>
+
+    <string name="add_snippet_short">新增片段</string>
+    <string name="cd_manage">管理模式</string>
+    <string name="cd_done">完成管理</string>
+    <string name="cd_undo">復原刪除</string>
+    <string name="cd_redo">重作刪除</string>
+    <string name="cd_panel_size">調整懸浮面板大小</string>
+    <string name="cd_panel_width">懸浮面板寬度</string>
+    <string name="cd_panel_height">懸浮面板高度</string>
+    <string name="cd_cancel">取消</string>
+    <string name="cd_save">儲存</string>
+    <string name="cd_snippet">複製片段：%1$s</string>
+    <string name="cd_delete">刪除</string>
+    <string name="cd_delete_snippet">刪除片段：%1$s</string>
+</resources>

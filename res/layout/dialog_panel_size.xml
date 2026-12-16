@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_panel"
+    android:orientation="vertical"
+    android:paddingStart="21dp"
+    android:paddingTop="21dp"
+    android:paddingEnd="21dp"
+    android:paddingBottom="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="30dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/symbol_width"
+            android:textColor="@color/ink"
+            android:textSize="20sp" />
+
+        <SeekBar
+            android:id="@+id/widthSeek"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="@string/cd_panel_width"
+            android:max="35" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="30dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/symbol_height"
+            android:textColor="@color/ink"
+            android:textSize="20sp" />
+
+        <SeekBar
+            android:id="@+id/heightSeek"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="@string/cd_panel_height"
+            android:max="40" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="17dp"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnSizeCancel"
+            android:layout_width="52dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_ghost_button"
+            android:clickable="true"
+            android:contentDescription="@string/cd_cancel"
+            android:focusable="true"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/symbol_cancel"
+            android:textColor="@color/muted"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/btnSizeSave"
+            android:layout_width="52dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="9dp"
+            android:background="@drawable/bg_primary_button"
+            android:clickable="true"
+            android:contentDescription="@string/cd_save"
+            android:focusable="true"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/symbol_save"
+            android:textColor="@color/white"
+            android:textSize="20sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream">#FBF6EE</color>
+    <color name="panel">#FFFCF7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#271F1A</color>
+    <color name="muted">#8B7D70</color>
+    <color name="faint">#B7A99C</color>
+    <color name="accent">#E33B2E</color>
+    <color name="accent_dark">#C22D22</color>
+    <color name="accent_soft">#FBE4E0</color>
+    <color name="accent_ripple">#22E33B2E</color>
+    <color name="line">#EDE1D3</color>
+    <color name="chip">#F8F0E5</color>
+    <color name="chip_pressed">#F2E5D6</color>
+    <color name="status_dark">#2A211C</color>
+    <color name="status_muted">#D6C8BB</color>
+    <color name="sage">#A9D4B6</color>
+    <color name="warning">#F5A38E</color>
+    <color name="transparent">#00000000</color>
+    <color name="ic_launcher_background">#E33B2E</color>
+    <color name="white">#FFFFFF</color>
+</resources>
